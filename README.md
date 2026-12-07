@@ -8,3 +8,4 @@
 - [Lab 6](Lab6/) — Faults
 - [Lab 7](Lab7/) — Byzantine Faults
 - [Lab 8](Lab8/) — Distributed Shared Memory
+- [Lab 9](Lab9/) — Collaborative Editing
